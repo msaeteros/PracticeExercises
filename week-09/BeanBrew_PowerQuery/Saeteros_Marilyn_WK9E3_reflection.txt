@@ -1,0 +1,40 @@
+
+#	Dana's request 	Power Query or another tool?	Why (3.A.5 word)
+1	Combine January, February and March into one table	Power Query 	Merging Data 
+2	Make “jt” and “JT” the same person	Power Query 	Cleaning Data 
+3	Work out the cost of each line: units × cost per unit	Power Query 	Calculating values 
+4	Keep a permanent record of who changed which delivery
+and when	Another tool 	Logging 
+
+5	Refuse to load the file at all if a cost cell contains text	Another tool 	Strict data type restriction 
+6	A nightly 40-step, branching job over 50 million rows	Another tool 	Performance or scalability
+7	Give the columns readable names	Power Query 	Shaping Data 
+
+
+Student Guide Category(3.B.2
+Database 	MySQL Database, PostgreSQL database 
+Files 	Excel workbook, Text/CSV
+Web 	Web, OData feed
+Microsoft Fabric and Azure 	Power BI semantic model, Dataflows
+Power Platform 	Dataverse 
+
+Task 2.3 
+
+Stor_Code Header Commands 
+
+- Replace value
+- Repalce Error
+- Split Column 
+- Group by 
+
+Types: delivery_date Date (calendar icon) · item_code Whole Number (123) · cost_per_unit Decimal Number
+
+
+Step (imagine a SQL Server source)					Folds or probably not?
+Remove Columns driver_notes, sys_batch	Folds 
+Filter rows: StoreCode is not TRN	Folds
+Group by StoreCode, sum LineCost	Folds 
+Add an Index Column (1,2,3 ...)	Probably not 
+Merge (join) Deliveries with Suppliers 	Folds 
+
+
